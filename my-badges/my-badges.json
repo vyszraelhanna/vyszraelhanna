@@ -1,0 +1,65 @@
+[
+  {
+    "id": "a-commit",
+    "tier": 1,
+    "desc": "One of my commit sha starts with \"a\".",
+    "body": "- <a href=\"https://github.com/Jailsonr12/Site_CsGo/commit/ad756d829798a387393dfcef8cd89337e8fb52fb\"><strong>a</strong>d756d829798a387393dfcef8cd89337e8fb52fb</a>",
+    "image": "https://my-badges.github.io/my-badges/a-commit.png"
+  },
+  {
+    "id": "chore-commit",
+    "tier": 0,
+    "desc": "I did a little housekeeping! 🧹",
+    "body": "Commits:\n\n- <a href=\"https://github.com/vyszraelhanna/smart-contract-audit-ethernaut/commit/b57ff3710bcba5614d85a7170afe12ad6a8ab82a\">b57ff37</a>: chore: update foundry.toml",
+    "image": "https://my-badges.github.io/my-badges/chore-commit.png"
+  },
+  {
+    "id": "favorite-word",
+    "tier": 0,
+    "desc": "My favorite word is \"add\".",
+    "body": "My favorite commit message words are:\n\n1. add (used 20 times)\n2. readme (used 19 times)\n3. level (used 19 times)\n4. [analydiamoreira] (used 19 times)\n5. update (used 17 times)",
+    "image": "https://my-badges.github.io/my-badges/favorite-word.png"
+  },
+  {
+    "id": "friday-13",
+    "tier": 0,
+    "desc": "I committed on Friday the 13th, One… By One…",
+    "body": "Commits:\n\n- <a href=\"https://github.com/vyszraelhanna/harvardx-cs50/commit/2d4ce7e6dd373ffb839ebf1977e9764bb67ba414\">2d4ce7e</a>",
+    "image": "https://my-badges.github.io/my-badges/friday-13.png"
+  },
+  {
+    "id": "github-anniversary-5",
+    "tier": 0,
+    "desc": "I joined GitHub 5 years ago.",
+    "body": "",
+    "image": "https://my-badges.github.io/my-badges/github-anniversary-5.png"
+  },
+  {
+    "id": "mass-delete-commit",
+    "tier": 1,
+    "desc": "When I delete code, I delete a lot.",
+    "body": "Commits:\n\n- <a href=\"https://github.com/Jailsonr12/Site_CsGo/commit/169c2b65cd23c1b193d43df10c0c704553d52a72\">169c2b6</a>",
+    "image": "https://my-badges.github.io/my-badges/mass-delete-commit.png"
+  },
+  {
+    "id": "st-patricks-day",
+    "tier": 0,
+    "desc": "I committed on St. Patrick's Day!",
+    "body": "Commits:\n\n- <a href=\"https://github.com/vyszraelhanna/smart-contract-audit-ethernaut/commit/9c93c691f46edb96b62b515e70f494bd7393ae6d\">9c93c69</a>\n- <a href=\"https://github.com/vyszraelhanna/smart-contract-audit-ethernaut/commit/b57ff3710bcba5614d85a7170afe12ad6a8ab82a\">b57ff37</a>\n- <a href=\"https://github.com/vyszraelhanna/smart-contract-audit-ethernaut/commit/dfdceba0a31070671fe912e4092d91981da8ae05\">dfdceba</a>",
+    "image": "https://my-badges.github.io/my-badges/st-patricks-day.png"
+  },
+  {
+    "id": "sleepy-coder",
+    "tier": 0,
+    "desc": "I am a sleepy coder.",
+    "body": "Commits:\n\n- <a href=\"https://github.com/vyszraelhanna/smart-contract-audit-ethernaut/commit/4c62cc52319a721a826b46767edc8bf88d3d3d82\">4c62cc5</a>\n- <a href=\"https://github.com/vyszraelhanna/smart-contract-audit-ethernaut/commit/2b7369f88e4f8d863339b7f280a183d28a8aebac\">2b7369f</a>\n- <a href=\"https://github.com/Jailsonr12/Site_CsGo/commit/169c2b65cd23c1b193d43df10c0c704553d52a72\">169c2b6</a>",
+    "image": "https://my-badges.github.io/my-badges/sleepy-coder.png"
+  },
+  {
+    "id": "evening-commits",
+    "tier": 0,
+    "desc": "I commit in the evening.",
+    "body": "Commits:\n\n- <a href=\"https://github.com/vyszraelhanna/smart-contract-audit-ethernaut/commit/db5f837e651fabe95c1bc9239b8bee258d5fad57\">db5f837</a>\n- <a href=\"https://github.com/vyszraelhanna/smart-contract-audit-ethernaut/commit/5a5ff04b247f95c0511d82097b7bda494e1e92f0\">5a5ff04</a>\n- <a href=\"https://github.com/vyszraelhanna/smart-contract-audit-ethernaut/commit/a3fbb9b41a0890c430255db25992931f8163c0d4\">a3fbb9b</a>\n- <a href=\"https://github.com/vyszraelhanna/smart-contract-audit-ethernaut/commit/972bec32fcdd5e10f5a492635a53d1a5efb8c8bc\">972bec3</a>\n- <a href=\"https://github.com/vyszraelhanna/smart-contract-audit-ethernaut/commit/dac5e04bb481f6d52959f01b8103cd4a09f7fdd3\">dac5e04</a>\n- <a href=\"https://github.com/more-devs-2-blu/sharp-system/commit/a96c6711d32ec94f03967c48ec408f9f1bc6ee56\">a96c671</a>",
+    "image": "https://my-badges.github.io/my-badges/evening-commits.png"
+  }
+]
