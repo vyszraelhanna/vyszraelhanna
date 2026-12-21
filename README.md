@@ -9,9 +9,6 @@
 <!-- Badges will appear here after running the my-badges workflow -->
 <!-- my-badges end -->
 
-<p align="center">
-  <img src="avatar.png" alt="Vyszrael Hanna" width="180" />
-</p>
 
 ---
 
