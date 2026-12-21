@@ -9,11 +9,6 @@
 <!-- Badges will appear here after running the my-badges workflow -->
 <!-- my-badges end -->
 
-<p align="center">
-  <img src="avatar.png" alt="Vyszrael Hanna" width="180" />
-</p>
-
----
 
 A little more about me...
 
@@ -25,6 +20,5 @@ npx vyszraelhanna
 
 ### Credits
 
-- Neofetch-like dynamic image style: [Andrew6rant](https://github.com/Andrew6rant/Andrew6rant)
 - Badge system: [my-badges](https://github.com/my-badges/my-badges)
-- npx card inspired by [Ridermansb](https://github.com/Ridermansb/ridermansb)
+
