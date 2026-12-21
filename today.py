@@ -174,9 +174,7 @@ def graph_repos_stars(
                     node {
                         ... on Repository {
                             nameWithOwner
-                            stargazers {
-                                totalCount
-                            }
+                            stargazerCount
                         }
                     }
                 }
@@ -246,9 +244,7 @@ def graph_repos_stars_page(owner_affiliation, cursor):
                     node {
                         ... on Repository {
                             nameWithOwner
-                            stargazers {
-                                totalCount
-                            }
+                            stargazerCount
                         }
                     }
                 }
@@ -765,20 +761,11 @@ def force_close_file(data, cache_comment):
 
 
 def stars_counter(data):
-    """
-    Safely counts stars, ignoring null repositories and null stargazers.
-    """
-    total_stars = 0
-
-    for item in data or []:
-        node = (item or {}).get('node') or {}
-        stargazers = node.get('stargazers') or {}
-
-        total_stars += int(
-            stargazers.get('totalCount') or 0
-        )
-
-    return total_stars
+    """Safely counts stars from each repository."""
+    return sum(
+        int(((item or {}).get("node") or {}).get("stargazerCount") or 0)
+        for item in (data or [])
+    )
 
 
 def svg_overwrite(
