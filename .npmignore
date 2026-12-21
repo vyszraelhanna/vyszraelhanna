@@ -1,0 +1,6 @@
+.github/
+cache/
+my-badges/
+today.py
+*.svg
+.gitignore
