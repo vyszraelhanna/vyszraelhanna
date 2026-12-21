@@ -6,10 +6,8 @@
 </a>
 
 <!-- my-badges start -->
-<!-- Badges will appear here after running the my-badges workflow -->
 <!-- my-badges end -->
 
-A little more about me...
 
 ---
 
