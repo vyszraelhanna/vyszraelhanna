@@ -61,5 +61,19 @@
     "desc": "I commit in the evening.",
     "body": "Commits:\n\n- <a href=\"https://github.com/vyszraelhanna/smart-contract-audit-ethernaut/commit/db5f837e651fabe95c1bc9239b8bee258d5fad57\">db5f837</a>\n- <a href=\"https://github.com/vyszraelhanna/smart-contract-audit-ethernaut/commit/5a5ff04b247f95c0511d82097b7bda494e1e92f0\">5a5ff04</a>\n- <a href=\"https://github.com/vyszraelhanna/smart-contract-audit-ethernaut/commit/a3fbb9b41a0890c430255db25992931f8163c0d4\">a3fbb9b</a>\n- <a href=\"https://github.com/vyszraelhanna/smart-contract-audit-ethernaut/commit/972bec32fcdd5e10f5a492635a53d1a5efb8c8bc\">972bec3</a>\n- <a href=\"https://github.com/vyszraelhanna/smart-contract-audit-ethernaut/commit/dac5e04bb481f6d52959f01b8103cd4a09f7fdd3\">dac5e04</a>\n- <a href=\"https://github.com/more-devs-2-blu/sharp-system/commit/a96c6711d32ec94f03967c48ec408f9f1bc6ee56\">a96c671</a>",
     "image": "https://my-badges.github.io/my-badges/evening-commits.png"
+  },
+  {
+    "id": "ab-commit",
+    "tier": 2,
+    "desc": "One of my commit sha starts with \"ab\".",
+    "body": "- <a href=\"https://github.com/vyszraelhanna/contribution-art/commit/abb4288984fa5ee20734d1ff6e36a8b2b6b76601\"><strong>ab</strong>b4288984fa5ee20734d1ff6e36a8b2b6b76601</a>",
+    "image": "https://my-badges.github.io/my-badges/ab-commit.png"
+  },
+  {
+    "id": "cafe-commit",
+    "tier": 0,
+    "desc": "I pushed a commit with \"cafe\" once.",
+    "body": "- <a href=\"https://github.com/vyszraelhanna/contribution-art/commit/4f8cafe34b286c5a3a286b6b15ef272e681375ae\">4f8<strong>cafe</strong>34b286c5a3a286b6b15ef272e681375ae</a>",
+    "image": "https://my-badges.github.io/my-badges/cafe-commit.png"
   }
 ]
